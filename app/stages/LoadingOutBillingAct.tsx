@@ -440,7 +440,7 @@ export default function LoadingOutBillingAct({
                                                 className="border border-gray-300 rounded px-2 py-1 text-[12px] outline-none"
                                                 placeholder="Enter e-way bill"
                                                 value={item.subQuestions[subIndex].subQuestionInputValue || ""}
-                                                maxLength={10}
+                                                maxLength={14}
                                                 onChange={(e) => {
                                                     setChecklistsLOBA((prev: any) => {
                                                       const newChecklists = [...prev];
